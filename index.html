@@ -29,25 +29,31 @@
 </header>
 
   <!-- ===== HERO ===== -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <h1 class="headline">Imagine the next level<br/> of <span>Fashion</span></h1>
-        <p class="sub">Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard.</p>
-        <a class="btn-primary" href="#">SHOP NOW</a>
+<section class="hero">
+  <div class="container hero-grid">
+    <!-- columna izquierda -->
+    <div class="hero-copy">
+      <h1 class="headline">Imagine the next level<br/> of <span>Fashion</span></h1>
+      <p class="sub">Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard.</p>
+      <a class="btn-primary" href="#">SHOP NOW</a>
 
-        <div class="hero-pagination">
-          <span class="bar active"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </div>
+      <!-- la barrita va dentro de hero-copy -->
+      <div class="hero-progress">
+        <span class="hp-start">01</span>
+        <span class="hp-track">
+          <span class="hp-fill" style="width:48%"></span>
+        </span>
+        <span class="hp-end">03</span>
       </div>
+    </div> <!-- ⬅️ CERRAR hero-copy AQUÍ -->
 
-      <div class="hero-img">
-        <img src="assets/hero.jpg" alt="Woman in brown trench coat">
-      </div>
+    <!-- columna derecha -->
+    <div class="hero-img">
+      <img src="assets/hero.jpg" alt="Woman in brown trench coat">
     </div>
-  </section>
+  </div> <!-- ⬅️ cierra hero-grid -->
+</section>
+
 
   <!-- ===== TRENDING PRODUCTS ===== -->
   <section class="section">
@@ -273,13 +279,20 @@
       </div>
     </div>
 
-    <div class="container footer-bottom">
-      <p>Copyright © 2025. beyou boutique. All Rights Reserved.</p>
-      <div class="social">
-        <a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
-        <a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
-      </div>
-    </div>
+  <div class="container footer-bottom">
+  <p>Copyright © 2025. beyou boutique. All Rights Reserved.</p>
+
+  <div class="social">
+    <a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+    <a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+  </div>
+
+  <!-- tarjetas de pago -->
+  <div class="payments">
+    <img src="assets/payments.png" alt="Mastercard, Visa, Discover, American Express">
+  </div>
+</div>
+
   </footer>
 
 </body>
